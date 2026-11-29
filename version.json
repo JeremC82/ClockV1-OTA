@@ -1,8 +1,8 @@
 {
- "version": "V1.73",
- "firmware": "Clock_V1.73.bin",
- "size": 1296976,
- "md5": "3b70afa1a5742fe74767b447ea26b08f",
+ "version": "V1.74",
+ "firmware": "Clock_V1.74.bin",
+ "size": 1304560,
+ "md5": "0e2d2150503acfee24164a82443f054b",
  "files": [
   {
    "name": "/Saint1.json",
@@ -54,7 +54,7 @@
   },
   {
    "name": "/index.html.gz",
-   "md5": "8181e7772d8e2f5052d84948986b338f"
+   "md5": "930e726e0f567b665f1c6996aa38b7c9"
   }
  ],
  "delete": [
