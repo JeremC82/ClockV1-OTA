@@ -1,8 +1,8 @@
 {
- "version": "V2.04",
- "firmware": "Clock_V2.04.bin",
- "size": 1301600,
- "md5": "ff5cac63269ac5f120307a115f59c414",
+ "version": "V2.05",
+ "firmware": "Clock_V2.05.bin",
+ "size": 1301792,
+ "md5": "3e21fe3158000cf0fd9731196129e193",
  "files": [
   {
    "name": "/Saint1.json",
