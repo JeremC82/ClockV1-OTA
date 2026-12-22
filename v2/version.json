@@ -1,8 +1,8 @@
 {
- "version": "V2.16",
- "firmware": "Clock_V2.16.bin",
- "size": 1332560,
- "md5": "7ebdc4656a1586a5a6ebd7d1e4bad56a",
+ "version": "V2.18",
+ "firmware": "Clock_V2.18.bin",
+ "size": 1340752,
+ "md5": "e386a1ebb2a1db1a17d4d599eee4514d",
  "files": [
   {
    "name": "/Saint1.json",
@@ -54,7 +54,7 @@
   },
   {
    "name": "/index.html.gz",
-   "md5": "1b242efe48308f2c0dc53af8a91fe3d5"
+   "md5": "e3e9c7c1ce21c6b4c7de20c1b9c20bec"
   }
  ],
  "delete": [
@@ -84,9 +84,9 @@
   "/freeserifitalic.png"
  ],
  "full": {
-  "firmware": "Clock_V2.16_complet.bin",
-  "size": 1398096,
-  "md5": "cc180f29afeda2aa1ef09d866c157a60"
+  "firmware": "Clock_V2.18_complet.bin",
+  "size": 1406288,
+  "md5": "ced8acd3f78aee71fed6652ac1b519ae"
  },
  "migrate": {
   "firmware": "Clock_V2.15.bin",
