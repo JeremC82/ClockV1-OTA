@@ -1,8 +1,8 @@
 {
- "version": "V2.44-S3",
- "firmware": "Clock_V2.44-S3.bin",
- "size": 1341456,
- "md5": "859ce4e0d479902c9fe0ccfe04483a1a",
+ "version": "V2.45-S3",
+ "firmware": "Clock_V2.45-S3.bin",
+ "size": 1343152,
+ "md5": "989a23f898550c9eb5fcdf323c6fdc27",
  "files": [
   {
    "name": "/Saint1.json",
@@ -84,8 +84,8 @@
   "/freeserifitalic.png"
  ],
  "full": {
-  "firmware": "Clock_V2.44-S3_complet.bin",
-  "size": 1406992,
-  "md5": "55d25b3d805c2d82cc12c2112fc19f30"
+  "firmware": "Clock_V2.45-S3_complet.bin",
+  "size": 1408688,
+  "md5": "0dce04102af02caf2b3dfe07fffa971a"
  }
 }
